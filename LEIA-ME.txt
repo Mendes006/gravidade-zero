@@ -1,0 +1,25 @@
+GRAVIDADE ZERO - VERSAO FINAL 2.0 (N3)
+
+COMO ABRIR
+1. Instale a Godot 4.7 (https://godotengine.org/download).
+2. Abra a Godot, clique em Importar e escolha o arquivo project.godot.
+3. Aperte F5.
+No Windows, o JOGAR.bat abre o jogo direto se a Godot estiver em ..\ferramentas\godot.
+
+CONTROLES
+WASD ou setas ... andar (sem gravidade: dar impulso)
+Shift ........... correr (sem gravidade: frear)
+E ............... interagir
+1, 2, 3 ......... responder o terminal
+P ou Esc ........ pausar
+H ............... ajuda
+F11 ............. tela cheia
+
+FASES
+1. Despertar ............ tutorial
+2. Blecaute ............. escuridao, celulas, radiacao e gerador
+3. Protocolo Vermelho ... lasers, drones e codigo de escape
+4. Gravidade Zero ....... movimento com inercia
+5. Contagem Final ....... contagem regressiva ate a capsula de fuga
+
+Mais detalhes em README.md e docs/GDD.md.

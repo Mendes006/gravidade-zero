@@ -1,0 +1,6 @@
+# Godot usa LF; o atalho do Windows precisa de CRLF
+* text=auto eol=lf
+*.bat text eol=crlf
+*.wav binary
+*.ttf binary
+*.png binary

@@ -1,0 +1,8 @@
+# Cache e importacoes da Godot (recriados ao abrir o projeto)
+.godot/
+*.translation
+
+# Saidas de exportacao e capturas de teste
+build/
+/capturas/
+*.tmp
