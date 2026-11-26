@@ -2,7 +2,7 @@
 
 Versão do jogo: 2.0 (entrega final N3)
 Disciplina: PAC Jogos Digitais, Engenharia de Software
-Grupo e integrantes: [preencher]
+Integrantes: Maicon Mendes, Caue Pereire e Matheus Correia de Oliveira
 
 ## 1. Proposta
 

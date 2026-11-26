@@ -238,6 +238,7 @@ func _draw_credits() -> void:
 	_title("CRÉDITOS", "Gravidade Zero - versão final (N3)")
 	Kit.panel(self, Rect2(240, 170, 800, 470), Pal.CYAN)
 	var lines: Array = [
+		["EQUIPE", "Maicon Mendes, Caue Pereire e Matheus Correia de Oliveira"],
 		["PROJETO", "PAC - Jogos Digitais | Engenharia de Software"],
 		["ENGINE", "Godot Engine 4 (licença MIT) - godotengine.org"],
 		["ARTE", "Toda desenhada por código: formas vetoriais 2D em GDScript"],
@@ -246,11 +247,11 @@ func _draw_credits() -> void:
 		["HISTÓRIA", "Lia Costa e a IRIS, a bordo da estação AURORA-7"],
 		["AGRADECIMENTOS", "Prof.ª Fernanda Correa e à equipe que testou o jogo no Dia do Analista"],
 	]
-	var y: float = 220.0
+	var y: float = 214.0
 	for l in lines:
 		Kit.text(self, Vector2(280, y), l[0], 12, Pal.CYAN, Kit.font_title)
-		Kit.text(self, Vector2(280, y + 26), l[1], 19, Pal.TEXT_SOFT, Kit.font_bold)
-		y += 58.0
+		Kit.text(self, Vector2(280, y + 25), l[1], 19, Pal.TEXT_SOFT, Kit.font_bold)
+		y += 52.0
 	_footer("ENTER ou ESC: voltar")
 
 

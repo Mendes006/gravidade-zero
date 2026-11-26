@@ -4,6 +4,8 @@ Jogo 2D de exploração e enigmas feito na Godot 4. Você é Lia Costa, engenhei
 
 Versão final (N3) do projeto do PAC Jogos Digitais, Engenharia de Software.
 
+**Equipe:** Maicon Mendes, Caue Pereire e Matheus Correia de Oliveira.
+
 ![Menu](docs/capturas/menu.png)
 
 | Fase 2: Blecaute | Fase 4: Gravidade Zero |
@@ -121,6 +123,7 @@ As configurações ficam em `export_presets.cfg`. A versão web é exportada sem
 
 ## Créditos e licenças
 
+- **Equipe:** Maicon Mendes, Caue Pereire e Matheus Correia de Oliveira.
 - **Engine:** Godot Engine 4.7 (MIT).
 - **Arte:** desenhada por código (formas vetoriais 2D), sem imagens de terceiros.
 - **Áudio:** músicas e efeitos sintetizados pela equipe com `tools/gerar_audio.py`.
