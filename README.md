@@ -14,10 +14,9 @@ Versão final (N3) do projeto do PAC Jogos Digitais, Engenharia de Software.
 
 ## Jogar sem instalar nada
 
-- **Windows:** baixe `GravidadeZero_Windows.zip`, extraia e abra `GravidadeZero.exe`.
-- **Navegador:** abra o link da versão web (Chrome, Edge ou Firefox) e clique na tela para liberar o som.
+- **Navegador (recomendado):** jogue em **https://mendes006.github.io/gravidade-zero/** (Chrome, Edge ou Firefox) e clique na tela para liberar o som.
+- **Windows:** baixe [GravidadeZero_Windows.zip](https://mendes006.github.io/gravidade-zero/GravidadeZero_Windows.zip), extraia e abra `GravidadeZero.exe`. Se o Windows mostrar "O Windows protegeu o computador", clique em "Mais informações" e em "Executar assim mesmo". Se ele bloquear o arquivo de vez, use a versão do navegador.
 
-[Preencher com os links do executável e da versão web depois de publicar.]
 
 ## Como executar pelo código-fonte
 
