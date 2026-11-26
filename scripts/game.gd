@@ -159,7 +159,7 @@ func _exit_tree() -> void:
 
 
 func _notification(what: int) -> void:
-	if what == NOTIFICATION_APPLICATION_FOCUS_OUT and state == State.PLAY:
+	if what == NOTIFICATION_APPLICATION_FOCUS_OUT and state == State.PLAY and not has_node("Demo"):
 		_open_pause()
 
 
