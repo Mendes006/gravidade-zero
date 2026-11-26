@@ -132,8 +132,9 @@ func _ready() -> void:
 	Kit.setup()
 	levels = LevelData.all()
 	save = SaveData.new()
-	if "--autotest" in OS.get_cmdline_user_args():
-		save.enabled = false
+	for arg in OS.get_cmdline_user_args():
+		if arg == "--autotest" or arg.begins_with("--demo"):
+			save.enabled = false        # testes e gravações começam do zero
 	save.load_file()
 	audio.music_volume = save.music_volume
 	audio.sfx_volume = save.sfx_volume
@@ -144,6 +145,13 @@ func _ready() -> void:
 		var tester: Node = load("res://tests/autotest.gd").new()
 		tester.name = "Autotest"
 		add_child(tester)
+	else:
+		for arg in OS.get_cmdline_user_args():
+			if arg.begins_with("--demo"):
+				var demo: Node = load("res://tests/demo.gd").new()
+				demo.name = "Demo"
+				add_child(demo)
+				break
 
 
 func _exit_tree() -> void:

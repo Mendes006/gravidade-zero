@@ -267,7 +267,7 @@ func _draw_story() -> void:
 	draw_rect(Rect2(0, 560, 1280, 160), Color(0, 0, 0.01, 0.92))
 	if g.level_loaded:
 		Kit.text(self, Vector2(60, 44), "FASE %d  -  %s" % [g.level_index + 1, String(g.level["name"]).to_upper()], 18, Pal.CYAN, Kit.font_title)
-		Kit.text_right(self, 1220, 44, g.level["sector"], 18, Pal.TEXT_DIM)
+		Kit.text(self, Vector2(60, 64), g.level["sector"], 15, Pal.TEXT_DIM)
 	else:
 		Kit.text(self, Vector2(60, 44), "GRAVIDADE ZERO", 18, Pal.CYAN, Kit.font_title)
 
